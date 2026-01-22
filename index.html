@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Boutique — Shoes</title>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body class="page">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+   
+        <span class="brand-name">ShoeStore</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#shop">Shop</a>
+        <a href="#nouveautes">Nouveautés</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-ghost" type="button" aria-label="Rechercher">
+          <ion-icon name="search-outline"></ion-icon>
+        </button>
+        <button class="btn btn-primary" type="button">
+          Mon panier
+          <ion-icon name="cart-outline"></ion-icon>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- BODY -->
+  <main class="site-main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="kicker" id="nouveautes">Nouveautés • Collection 2026</p>
+          <h1 class="hero-title">Trouve la paire parfaite pour ton quotidien.</h1>
+          <p class="hero-text">
+            Découvre notre sélection : running, training, lifestyle. Livraison rapide et retours simples.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#shop">Voir le shop</a>
+            <a class="btn btn-ghost" href="#contact">Nous contacter</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <p class="hero-card-title">Conseil</p>
+          <p class="hero-card-text">
+            Survole une carte pour voir l’animation et les prix.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP (ton animation) -->
+    <section class="shop-section" id="shop">
+      <div class="container">
+        <h2 class="title-shop">SHOP</h2>
+
+        <div class="main bd-grid">
+          <article class="card">
+            <div class="card-img">
+              <img src="img1.png" alt="Chaussure modèle 1" />
+            </div>
+
+            <div class="card-name">
+              <p>AIR ZOOM PEGASUS</p>
+            </div>
+
+            <div class="card-prices">
+              <a href="#" class="card-icon" aria-label="Ajouter aux favoris">
+                <ion-icon name="heart-outline"></ion-icon>
+              </a>
+              <div>
+                <span class="card-price card-price-before">790.00DT</span>
+                <span class="card-price card-price-now">449.00DT</span>
+              </div>
+              <a href="#" class="card-icon" aria-label="Ajouter au panier">
+                <ion-icon name="cart-outline"></ion-icon>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img">
+              <img src="img2.png" alt="Chaussure modèle 2" />
+            </div>
+
+            <div class="card-name">
+              <p>AIR ZOOM PEGASUS</p>
+            </div>
+
+            <div class="card-prices">
+              <a href="#" class="card-icon" aria-label="Ajouter aux favoris">
+                <ion-icon name="heart-outline"></ion-icon>
+              </a>
+              <div>
+                <span class="card-price card-price-before">890.00DT</span>
+                <span class="card-price card-price-now">549.00DT</span>
+              </div>
+              <a href="#" class="card-icon" aria-label="Ajouter au panier">
+                <ion-icon name="cart-outline"></ion-icon>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img">
+              <img src="img3.png" alt="Chaussure modèle 3" />
+            </div>
+
+            <div class="card-name">
+              <p>AIR ZOOM PEGASUS</p>
+            </div>
+
+            <div class="card-prices">
+              <a href="#" class="card-icon" aria-label="Ajouter aux favoris">
+                <ion-icon name="heart-outline"></ion-icon>
+              </a>
+              <div>
+                <span class="card-price card-price-before">690.00DT</span>
+                <span class="card-price card-price-now">449.00DT</span>
+              </div>
+              <a href="#" class="card-icon" aria-label="Ajouter au panier">
+                <ion-icon name="cart-outline"></ion-icon>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img">
+              <img src="img4.png" alt="Chaussure modèle 4" />
+            </div>
+
+            <div class="card-name">
+              <p>AIR ZOOM PEGASUS</p>
+            </div>
+
+            <div class="card-prices">
+              <a href="#" class="card-icon" aria-label="Ajouter aux favoris">
+                <ion-icon name="heart-outline"></ion-icon>
+              </a>
+              <div>
+                <span class="card-price card-price-before">590.00DT</span>
+                <span class="card-price card-price-now">349.00DT</span>
+              </div>
+              <a href="#" class="card-icon" aria-label="Ajouter au panier">
+                <ion-icon name="cart-outline"></ion-icon>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <p class="muted">
+            Une question sur une pointure, une commande ou un retour ? Écris-nous.
+          </p>
+        </div>
+
+        <form class="contact-form">
+          <input class="field" type="text" placeholder="Nom" />
+          <input class="field" type="email" placeholder="Email" />
+          <textarea class="field" rows="4" placeholder="Message"></textarea>
+          <button class="btn btn-primary" type="button">Envoyer</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> ShoeStore. Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="#">Mentions légales</a>
+        <a href="#">CGV</a>
+        <a href="#">Confidentialité</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Icons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
